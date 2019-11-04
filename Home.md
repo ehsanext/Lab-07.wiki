@@ -1,1 +1,1 @@
-Welcome to the Lab-07 wiki!
+That's pretty amazing. It's so cool how the web works. Users only see webpages and websites and they just use it. Finding how this webpages are working and how much data might get sent and received in a millisecond is so amazing. Everything is organized and going back and force to see what its users needs, process it and send it back to the user and show it. Like I can say normal users have no idea how amazing is this much works ( especially back end part ) to work for their data and give it back to them.
